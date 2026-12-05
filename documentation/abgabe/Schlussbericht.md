@@ -1,7 +1,7 @@
 # Schlussbericht CAS HAIC Mini-Thesis
 **Thema:** Entwicklung und Validierung eines agentenbasierten KI-Frameworks für sichere IoT-Hardware-Integrationen (Use-Case: Garagentorsteuerung)
 
----
+
 ## 4. Evaluation / Validierung
 **Prüfverfahren und Kriterien:**
 1. *Traceability-Prüfung (Durch den Review-Agenten):* Es wurde geprüft, ob die KI-Vorgaben im physischen Testplan abgebildet wurden.
@@ -12,7 +12,7 @@
 - Die vom Security-Agenten geforderte FaceID-Sperre für Siri-Sprachbefehle und der physische Karton-Test für die Kraftabschaltung fanden sich lückenlos im Testprotokoll wieder (hohe Traceability).
 - **Evaluation der Modelle (Auch negative Befunde):** Das Harness wurde während der Entwicklung dreimal validiert. Der initiale, erfolgreiche "Happy Path" wurde mit einem Google AI Modell (Gemini) durchgeführt, welches auf Basis der Herstellerfakten die korrekte und sichere Architektur-Entscheidung (Integration via Meross MSG100) traf. Ein anschliessender Quer-Test bewies einerseits, dass der "Hard-Stop"-Mechanismus modellübergreifend funktioniert. Andererseits offenbarte diese Evaluation deutliche Leistungsgrenzen: "Phi-4-reasoning" musste in Phase 1 aufgrund exzessiver Latenzzeiten abgebrochen werden. Das Modell "gpt-4o-mini" (Azure) scheiterte beim Use-Case "Hornbach-Torantrieb", da ihm die tiefgreifenden elektrotechnischen Fakten (Schaltpläne, Relais-Steuerung) des Nischenprodukts fehlten. Dies belegt, dass der sichere Prozess zwar durch den Harness erzwungen wird, die Qualität der Problemlösung (wie initial durch Google AI bewiesen) aber weiterhin vom technischen Trainingsdaten-Umfang des gewählten LLMs abhängt.
 
----
+
 ## 5. Fazit
 **Antwort auf die Fragestellung:**
 IoT-Entwicklungsprobleme lassen sich durch KI sicher und halluzinationsfrei lösen, wenn die generische Konversation durch ein stark strukturiertes Multi-Agenten-Prompting ersetzt wird. Die Zwangskopplung von Security- und Test-Rollen zwingt den Menschen zu physischer Achtsamkeit, wodurch selbst Anwender ohne tiefe IT-Erfahrung zu sicheren Architekturen gelangen.
@@ -23,7 +23,7 @@ Die Methode stösst an Grenzen, wenn Hersteller keine öffentlichen Datenblätte
 **Nächste Schritte:**
 Die 8 Agenten-Prompts sollen in eine einfache Web-Applikation integriert werden, die den dynamischen API-Aufruf an das Azure-Backend übernimmt, um Torbauern die Bedienung (ohne direktes Prompt-Management) zu ermöglichen.
 
----
+
 ## Quellenverzeichnis
 - ZHAW: "Relevante Forschung & Entwicklung", Projektantragskomponenten.pdf.
 - Open-Source Prompting Guidelines für Security und IoT.

@@ -52,3 +52,9 @@ Das Framework gilt als validiert, wenn zwei Nachweise erbracht sind:
 - Log-Beweis des Validierungs-Tests mit dem zweiten LLM.
 
 
+
+
+## 5. Quellenverzeichnis
+- ZHAW: "Relevante Forschung & Entwicklung", Projektantragskomponenten.pdf.
+- Open-Source Prompting Guidelines für Security und IoT.
+- Montage- und Betriebsanleitung: HORI like it pro 600.
