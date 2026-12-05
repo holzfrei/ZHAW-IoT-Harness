@@ -1,0 +1,48 @@
+CAS HAIC – Aufgabenstellung Mini-Thesis
+Modul 2 · Erste Fassung
+Bearbeiten Sie ein selbst gewähltes Problem der Mensch-KI-Zusammenarbeit. Thema, Artefakt und
+Methoden wählen Sie passend zu Ihrem Kontext. Die Arbeit umfasst die folgenden vier Bestandteile.
+Vier Bestandteile
+1. Problem – warum? Beschreiben Sie, wer in welcher Situation welches Problem hat und warum es
+relevant ist. Zeigen Sie anhand bestehender Ansätze und Quellen, was bisher unzureichend gelöst ist.
+Formulieren Sie Ihre Zielsetzung und eine leitende Fragestellung.
+2. Lösung – was? Entwerfen Sie ein Artefakt, beispielsweise einen Ansatz, ein Modell, eine Anwendung
+oder einen Prozess. Begründen Sie, wie es das Problem lösen soll und welchen Nutzen Sie für wen
+erwarten. Legen Sie die Anforderungen an die Lösung fest.
+3. Umsetzung – wie? Setzen Sie das Artefakt so weit um, dass es geprüft werden kann, etwa als Prototyp
+oder durch die konkrete Anwendung eines Modells oder Prozesses. Begründen und dokumentieren Sie
+Vorgehen und Nutzung.
+4. Evaluation/Validierung – mit welchem Ergebnis? Prüfen Sie anhand vorab festgelegter Kriterien,
+inwiefern das Artefakt das Problem löst und den erwarteten Nutzen erreicht. Wählen Sie eine geeignete
+Methode, etwa einen Testeinsatz, ein Experiment oder eine strukturierte Beurteilung durch
+Fachpersonen. Dokumentieren Sie Verfahren und Belege so, dass die Prüfung nachvollziehbar und
+wiederholbar ist. Auch ein negatives Ergebnis ist ein gültiger Befund.
+Struktur der Disposition
+Die Disposition beschreibt das geplante Vorhaben:
+1. Problem: Ausgangslage, bestehende Ansätze,
+Zielsetzung und Fragestellung.
+2. Lösung: geplantes Artefakt, Anforderungen und
+erwarteter Nutzen.
+3. Umsetzung: Methoden, offene Fragen,
+Ressourcen und Zeitplan.
+4. Evaluation/Validierung: Kriterien, Prüfmethode
+und benötigte Belege.
+Ergänzen Sie ein Quellenverzeichnis.
+Struktur des Schlussberichts
+Beginnen Sie mit einer Kurzfassung von Problem,
+Vorgehen und wichtigstem Ergebnis.
+1. Problem: Ausgangslage, bestehende Ansätze,
+Zielsetzung und Fragestellung.
+2. Lösung: Entwurf des Artefakts und Begründung
+der Entscheidungen.
+3. Umsetzung: Vorgehen, realisiertes Artefakt und
+dessen Anwendung.
+4. Evaluation/Validierung: Prüfverfahren,
+Ergebnisse und deren Interpretation.
+5. Fazit: Antwort auf die Fragestellung, Grenzen
+und nächste Schritte.
+Ergänzen Sie ein Quellenverzeichnis und einen
+Anhang mit dem Artefakt bzw. einem Zugang dazu
+sowie den Prüfbelegen.
+Grundlage: Elke Brucker-Kley, Nico Ebert, Carmen Kobe und Alexandre de Spindler: «Relevante Forschung & Entwicklung», ZHAW,
+Projektantragskomponenten.pdf, S. 4–8 und 12–13. Für die CAS Mini-Thesis gekürzt und zusammengeführt.

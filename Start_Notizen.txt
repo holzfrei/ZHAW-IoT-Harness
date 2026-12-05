@@ -1,0 +1,47 @@
+
+Kick off Notizen
+
+Theorie Vs. Hypothese
+
+drei Ebene der Nützlichkeit der Theorie
+1, Erklären (explain): beschreibt 
+2, Voraussagen (predict): wo eine Theorie nützlich wird
+3, (manipulate) Wie muss ich etwas anpassen um Resultate zu ändern
+
+
+Hypothese ist eine noch nicht bewiesene Annahme, wenn es bewiesen wird = Theorie.
+D.h. wenn man etwas beobachtet, dann ist es durch eine Theorie erklärbar.
+
+
+Beweisen (Erklärung, Beleg): ich definiere in welchem Kontext eine methodische Begründung.
+ - kann erklärt werden wie es gemacht wurde, damit jmd andere diese nachvollziehen können
+
+Das Experiment muss:
+ - nachvollziehbar sein
+ - objektiv beurteilbar
+
+Komponente der Beurteilung der Aufgabe:
+ 1. Objektivität: wenn unterschiedliche Personen auf die gleiche Resultate kommen
+ 2. Reliabilität: wenn der gleiche Person auf die gleiche Resultat kommt
+ 3. Validität: wenn auch in anderen Bereichen ähnliche Resultate erzeugt werden
+
+Bei LLM Objektivität ist ein Problem: aus dem Grund muss man dokumentieren bei der Eingabe diese Ausgabe.
+
+Die Eingabe ist mehr Wert wenn es Modellunabhängig funktionieren.
+
+
+in der ARBEIT WICHTIG:
+- Nachvollziehbarkeit
+- die Theorie erhöht die PraxisWert (=Relevanz)
+
+
+WAS ZU TUN:
+Ein Problem definieren,
+eine Lösungsidee haben und
+eine Idee davon haben wie es zu valideren
+WENN ES Relevant ist: wer, welches Ziel und Hindernis
+ - state of the art (existierende Lösungen)
+Definiere beide:
+ - Goal (was, Sollzustand) UND Objective (wie, das Mittel u.A. Prozess) 
+Validierung (Gedanken bereits bei Definition überlegen)
+

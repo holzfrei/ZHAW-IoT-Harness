@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slide: Agentenbasierte Vorgehensweise für IoT-Lösungen</title>
+    <style>
+        :root {
+            --primary-color: #00467f;
+            --accent-color: #007bff;
+            --text-main: #333;
+            --bg-color: #e9ecef;
+            --slide-bg: #ffffff;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .slide-container {
+            background-color: var(--slide-bg);
+            width: 1200px;
+            aspect-ratio: 16 / 9;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            padding: 40px 60px;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            border-bottom: 3px solid var(--primary-color);
+            padding-bottom: 15px;
+            margin-bottom: 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+        }
+
+        h1 {
+            color: var(--primary-color);
+            font-size: 2.2rem;
+            margin: 0;
+        }
+
+        .subtitle {
+            color: #666;
+            font-size: 1.2rem;
+            font-weight: 500;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: 1fr 1fr;
+            gap: 30px;
+            flex-grow: 1;
+        }
+
+        .card {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 25px;
+            border-left: 5px solid var(--accent-color);
+        }
+
+        .card.problem { border-left-color: #dc3545; }
+        .card.solution { border-left-color: #28a745; }
+        .card.execution { border-left-color: #ffc107; }
+        .card.validation { border-left-color: #17a2b8; }
+
+        h2 {
+            margin-top: 0;
+            font-size: 1.4rem;
+            color: var(--text-main);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        ul {
+            padding-left: 20px;
+            margin-bottom: 0;
+            font-size: 1.1rem;
+            line-height: 1.5;
+            color: #444;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        li strong {
+            color: var(--text-main);
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="slide-container">
+        <header>
+            <h1>Agentenbasierte Vorgehensweise für IoT-Lösungen</h1>
+            <div class="subtitle">CAS HAIC – Mini-Thesis Disposition</div>
+        </header>
+
+        <div class="grid">
+            <!-- 1. Problem -->
+            <div class="card problem">
+                <h2>1. Problem & Zielsetzung</h2>
+                <ul>
+                    <li><strong>Ausgangslage:</strong> IoT-Projekte sind komplex (Sicherheit, Hardware, Schnittstellen). Unstrukturierte KI-Nutzung führt zu blinden Annahmen und Risiken.</li>
+                    <li><strong>Lücke:</strong> Gängige KI-Frameworks vernachlässigen physische Limitationen und Sicherheitsbedürfnisse bei Aktuatoren.</li>
+                    <li><strong>Ziel:</strong> Entwicklung einer sicheren, nachvollziehbaren & wiederholbaren Methode für IoT-Projekte mit KI-Agenten.</li>
+                </ul>
+            </div>
+
+            <!-- 2. Lösung -->
+            <div class="card solution">
+                <h2>2. Lösung (Artefakt)</h2>
+                <ul>
+                    <li><strong>Vorgehensmodell (Meta):</strong> 7-phasiges Framework mit 8 spezialisierten KI-Agenten-Rollen (Requirements, Research, Security, etc.).</li>
+                    <li><strong>Praxis-Nachweis:</strong> Entwicklung eines iOS-basierten Garagentoröffners (ohne dauerhafte Antriebsänderung).</li>
+                    <li><strong>Kernprinzip:</strong> <i>Human-in-the-Loop</i> vor jeder physischen Interaktion; strikte Trennung von KI-Logs und Dokumentation.</li>
+                </ul>
+            </div>
+
+            <!-- 3. Umsetzung -->
+            <div class="card execution">
+                <h2>3. Umsetzung (Wie?)</h2>
+                <ul>
+                    <li><strong>Methodik:</strong> Strukturierter Chatprozess mit dokumentierten Prompt-Vorlagen pro Projektphase.</li>
+                    <li><strong>Ressourcen:</strong> LLMs (GPT-4/Claude 3), bestehendes Tor/Antrieb, ggf. Hue-Hub, Sandbox-Testumgebung.</li>
+                    <li><strong>Zeitplan:</strong> 1-Wochen-Sprint (Tag 1-2: Framework-Bau, Tag 3-4: KI-Konzeption, Tag 5-6: Prototyp & Test, Tag 7: Abschluss).</li>
+                </ul>
+            </div>
+
+            <!-- 4. Validierung -->
+            <div class="card validation">
+                <h2>4. Validierung (Ergebnisprüfung)</h2>
+                <ul>
+                    <li><strong>Kriterien:</strong> Reproduzierbare Funktion, Sicherheit (keine Fehlbewegungen), lückenlose KI-Nachvollziehbarkeit.</li>
+                    <li><strong>Methode:</strong> Reale Tests am isolierten/live Toröffner + Abnahmeprotokolle.</li>
+                    <li><strong>Stresstest:</strong> Verschärfte Prüfung durch Durchführung mit zwei <i>unterschiedlichen LLM-Modellen</i> ODER an einem <i>zweiten IoT-Use-Case</i>.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
