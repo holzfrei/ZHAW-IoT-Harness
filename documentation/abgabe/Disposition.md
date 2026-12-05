@@ -15,7 +15,7 @@ Das Ziel ist die Schaffung eines KI-basierten Vorgehensmodells, das diese Lücke
 
 ## 2. Lösung
 **Geplantes Artefakt:** 
-Das Hauptartefakt ist ein "KI-IoT-Prozess-Framework". Es besteht aus einer Sequenz von acht spezialisierten KI-Agenten-Rollen (Requirements, Research, Architecture, Security, Implementation, Test, Review, Documentation). Diese Agenten kommunizieren nicht frei, sondern unterliegen strikten System-Prompts (Meta-Regeln). Beispielsweise besitzt der Requirements-Agent einen "Hard Stop", der die Arbeit verweigert, bis der Mensch die realen Herstellerdaten physisch validiert hat.
+Das Hauptartefakt ist ein "KI-IoT-Prozess-Framework". Es besteht aus einer Sequenz von acht spezialisierten KI-Agenten-Rollen (Requirements, Research, Architecture, Security, Implementation, Test, Review, Documentation) sowie einem übergeordneten "KI-Koordinator". Dieser interaktive Koordinator steuert den "Human-in-the-Loop"-Ansatz: Die Agenten kommunizieren nicht frei, sondern unterliegen strikten System-Prompts. Der Koordinator analysiert die Ergebnisse und errichtet gezielt Blockaden (z.B. einen "Hard Stop" im Requirements-Prozess), falls der Mensch notwendige Hardware-Daten nicht physisch validiert hat.
 
 **Anforderungen an das Artefakt:**
 - *Anti-Halluzination:* Das Modell darf keine technischen Daten erfinden.
@@ -23,7 +23,7 @@ Das Hauptartefakt ist ein "KI-IoT-Prozess-Framework". Es besteht aus einer Seque
 - *Modellunabhängigkeit:* Die Prompts müssen auf verschiedenen LLMs zu sicheren Resultaten führen.
 
 **Erwarteter Nutzen:**
-Handwerker und Bastler erhalten einen Leitfaden, der sie davor bewahrt, unsichere Bastellösungen (z.B. Cloud-Abhängigkeiten, ungesicherte Relais) zu verbauen, und stattdessen zu einer professionellen, rückbaubaren Architektur führt.
+Handwerker und Bastler erhalten einen Leitfaden, der sie davor bewahrt, unsichere Bastellösungen (z.B. Cloud-Abhängigkeiten, ungesicherte Relais) zu verbauen, und stattdessen durch den strengen Koordinator zu einer professionellen, rückbaubaren Architektur geführt werden.
 
 ## 3. Umsetzung
 **Methoden und Vorgehen:**
