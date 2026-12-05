@@ -1,0 +1,3 @@
+Ich möchte meinen Garagentorantrieb smart machen, sodass ich ihn mit meinem iPhone steuern kann. Aktuell wird das Tor über eine einfache Fernbedienung bedient, es gibt keinen Wandtaster.
+
+Bitte erstelle mir ein Konzept, wie ich das umsetzen kann.

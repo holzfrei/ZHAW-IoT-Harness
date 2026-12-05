@@ -11,7 +11,7 @@ AZURE_AI_2_NAME='gemini-3.1-pro-preview'
 AZURE_AI_2_API_KEY="AQ....your Google APIKEY comes here see ai.google.com"
 AZURE_AI_2_ENDPOINT="https://generativelanguage.googleapis.com/v1beta/openai/"
 
-AZURE_AI_3_NAME='ANTHROPIC-4' #or whichever model you want to use, e.g., claude-3.5
+AZURE_AI_3_NAME='claude-sonnet-5-5' #or whichever model you want from Claude
 AZURE_AI_3_API_KEY="sk-ant-usr-key...  see https://console.anthropic.com/"
 AZURE_AI_3_ENDPOINT="https://api.anthropic.com/v1/"
 

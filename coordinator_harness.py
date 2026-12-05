@@ -59,8 +59,8 @@ def run_agent(client, deployment_name, system_prompt, user_context, temperature=
             messages=[
                 {"role": "system", "content": system_prompt},
                 {"role": "user", "content": user_context}
-            ],
-            temperature=temperature
+            ]
+          #OFF by TK  ,temperature=temperature
         )
         return response.choices[0].message.content
     except Exception as e:
