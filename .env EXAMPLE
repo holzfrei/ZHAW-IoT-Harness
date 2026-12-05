@@ -1,0 +1,18 @@
+
+#Unfortunately, the OpenAI API version is a must when calling Azure services
+OPENAI_API_VERSION="2025-04-01-preview"
+
+
+AZURE_AI_1_NAME='gpt-6.2-astra'
+AZURE_AI_1_API_KEY='CJV.....your KEY comes here'
+AZURE_AI_1_ENDPOINT='https://<YOURHOSTNAME in Azure>.services.ai.azure.com/api/projects/YOUR-PROJECT comes here'
+
+AZURE_AI_2_NAME='gemini-3.1-pro-preview'
+AZURE_AI_2_API_KEY="AQ....your Google APIKEY comes here see ai.google.com"
+AZURE_AI_2_ENDPOINT="https://generativelanguage.googleapis.com/v1beta/openai/"
+
+AZURE_AI_3_NAME='ANTHROPIC-4' #or whichever model you want to use, e.g., claude-3.5
+AZURE_AI_3_API_KEY="sk-ant-usr-key...  see https://console.anthropic.com/"
+AZURE_AI_3_ENDPOINT="https://api.anthropic.com/v1/"
+
+#etc. for other models, you can add more AZURE_AI_X_NAME, AZURE_AI_X_API_KEY, and AZURE_AI_X_ENDPOINT entries as needed.
