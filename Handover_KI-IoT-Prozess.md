@@ -226,7 +226,7 @@ Um Objektivität und Reliabilität zu gewährleisten (die bei LLMs naturgemäss 
 Die Vorgehensweise gilt als demonstriert, wenn sie am realen oder sicher isolierten Toröffner zu einem überprüften Ergebnis führt.
 
 Um die Reliabilität und die Modellunabhängigkeit zu beweisen, wird die Validierung verschärft. Als Beweis für die Tragfähigkeit des Ansatzes wird eine der beiden folgenden Strategien angewandt:
-- **Strategie A (Fokus Modelle):** Der Agenten-Prozess wird zur Lösung des Garagentor-Problems parallel oder sequenziell mit zwei unterschiedlichen LLM-Modellen (z. B. GPT-4 und Claude 3) durchgespielt, um zu prüfen, ob der Prozess robust genug ist, in beiden Fällen ein valides Resultat zu liefern.
+- **Strategie A (Fokus Modelle):** Der Agenten-Prozess wird zur Lösung des Garagentor-Problems parallel oder sequenziell mit zwei unterschiedlichen LLM-Modellen (z. B. GPT-4 und Claude Sonnet 5.5) durchgespielt, um zu prüfen, ob der Prozess robust genug ist, in beiden Fällen ein valides Resultat zu liefern.
 - **Strategie B (Fokus Anwendungsfälle):** Der Prozess wird genutzt, um neben dem Garagentor-Öffner noch eine zweite, unterschiedliche IoT-Aufgabe (z. B. Sensorauswertung) methodisch zu bearbeiten.
 
 Zu prüfende Qualitätsmerkmale sind:

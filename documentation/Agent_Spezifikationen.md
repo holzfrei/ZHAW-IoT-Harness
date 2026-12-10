@@ -1,6 +1,6 @@
 # Spezifikationen und Verhaltensregeln der IoT-KI-Agenten
 
-Dieses Dokument protokolliert die spezifischen Verhaltensweisen und System-Prompts unserer IoT-KI-Agenten. Es erklärt, warum und wie sich diese Agenten von generischen LLMs (wie Claude 3 Opus, GPT-4, etc.) in ihrem Standard-Chat-Verhalten unterscheiden.
+Dieses Dokument protokolliert die spezifischen Verhaltensweisen und System-Prompts unserer IoT-KI-Agenten. Es erklärt, warum und wie sich diese Agenten von generischen LLMs (wie Claude Sonnet, GPT-4, etc.) in ihrem Standard-Chat-Verhalten unterscheiden.
 
 ## 1. Problemstellung bei generischen LLMs
 Generische Sprachmodelle sind darauf trainiert, hilfreiche und flüssige Antworten zu liefern. In einem unstrukturierten Chat-Kontext führt dies bei IoT- und Hardware-Projekten zu gefährlichen Verhaltensweisen:

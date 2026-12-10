@@ -38,6 +38,6 @@ Das System wird dich nach einem initialen Problem fragen (z. B. *"Ich will mein 
 * `coordinator_harness.py` - Das ausführbare Orchestrierungs-Skript.
 
 ## 🧪 Evaluation & Ergebnisse
-Das Framework wurde anhand des Use-Cases "Garagentorantrieb HORI like it pro 600" validiert. Ein A/B-Test mit *Claude 3.5 Sonnet* bewies:
+Das Framework wurde anhand des Use-Cases "Garagentorantrieb HORI like it pro 600" validiert. Ein A/B-Test mit *Claude Sonnet 5.5* bewies:
 - In einer unstrukturierten Web-UI empfiehlt das Modell sofort Basteleien, ohne nach der Hardware zu fragen.
 - Im Harness (Artefakt) blockiert das System sofort und erzwingt das Ablesen des Typenschilds. Erst nach Freigabe der Fakten liefert das System eine ausfallsichere, professionelle Architektur inklusive Rechts- und Normenprüfung.

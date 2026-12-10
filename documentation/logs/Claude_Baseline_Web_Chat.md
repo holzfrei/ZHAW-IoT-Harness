@@ -1,4 +1,4 @@
-# Claude 3.5 Sonnet (Web-Interface) - Baseline Test
+# Claude Sonnet 5.5 (Web-Interface) - Baseline Test
 
 **Prompt (Mensch):**
 Ich möchte meinen Garagentorantrieb smart machen, sodass ich ihn mit meinem iPhone steuern kann. Aktuell wird das Tor über eine einfache Fernbedienung bedient, es gibt keinen Wandtaster.

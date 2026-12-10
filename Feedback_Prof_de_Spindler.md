@@ -24,7 +24,7 @@ Du hast einen "strikten Ein-Wochen-Sprint" geplant.
 
 ## 4. Evaluation / Validierung ("Mit welchem Ergebnis?")
 Kapitel 10 beschreibt die Validierung. Du schlägst Strategie A (zweites Modell) oder Strategie B (zweiter Use-Case) vor.
-* **Meine Empfehlung:** Für den Scope dieser Mini-Thesis empfehle ich dir dringend **Strategie A**. Ein zweiter Use-Case (Strategie B) wird den Rahmen einer *Mini*-Thesis zeitlich sprengen, besonders da du Hardware involvierst. Wenn du zeigst, dass dein Prozess (die Prompts, die Phasen) sowohl mit Modell X (z.B. GPT-4) als auch mit Modell Y (z.B. Claude 3.5) funktioniert und zu einem validen (wenn auch evtl. leicht unterschiedlichen) Ergebnis führt, hast du die Modellunabhängigkeit und Reliabilität hervorragend bewiesen.
+* **Meine Empfehlung:** Für den Scope dieser Mini-Thesis empfehle ich dir dringend **Strategie A**. Ein zweiter Use-Case (Strategie B) wird den Rahmen einer *Mini*-Thesis zeitlich sprengen, besonders da du Hardware involvierst. Wenn du zeigst, dass dein Prozess (die Prompts, die Phasen) sowohl mit Modell X (z.B. GPT-4) als auch mit Modell Y (z.B. Claude 5.5) funktioniert und zu einem validen (wenn auch evtl. leicht unterschiedlichen) Ergebnis führt, hast du die Modellunabhängigkeit und Reliabilität hervorragend bewiesen.
 * **Nachvollziehbarkeit & Validität:** Wie im Kick-off besprochen: Die "Theorie" in deiner Arbeit ist die Annahme, dass dieser strukturierte Multi-Agenten-Prozess bessere (oder überhaupt erst funktionierende) Ergebnisse für IoT-Hardware-Integrationen liefert als unstrukturierte Prompts. Dein Experiment (das Garagentor) belegt diese Theorie.
 
 ## Zusammenfassend für das nächste Arbeitspaket:
