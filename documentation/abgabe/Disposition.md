@@ -1,5 +1,5 @@
 # KI-IoT-Prozess-Framework: Sicherheit vor Halluzination in der Mensch-KI-Zusammenarbeit
-**Autor:** [Dein Vor- und Nachname]
+**Autor:** Tamas Kis
 **Disposition CAS HAIC Mini-Thesis**
 
 ## 1. Problem
