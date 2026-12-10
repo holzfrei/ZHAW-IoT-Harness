@@ -1,60 +1,60 @@
-# Disposition CAS HAIC Mini-Thesis
-**Thema:** Entwicklung und Validierung eines agentenbasierten KI-Frameworks für sichere IoT-Hardware-Integrationen am Beispiel einer Garagentorsteuerung
+# KI-IoT-Prozess-Framework: Sicherheit vor Halluzination in der Mensch-KI-Zusammenarbeit
+**Autor:** [Dein Vor- und Nachname]
+**Disposition CAS HAIC Mini-Thesis**
 
 ## 1. Problem
-**Ausgangslage und Problemrelevanz:** 
-KMUs im Handwerk (z. B. Tor- und Gartenbauer) sowie technikaffine Hausbesitzer sehen sich zunehmend mit Kundenwünschen nach Smart-Home-Integrationen konfrontiert. Während die rein mechanische Installation zur Kernkompetenz dieser Zielgruppe gehört, fehlen oft das Wissen und die Methoden für eine sichere, resiliente Einbindung in moderne IT-Ökosysteme (z. B. Netzwerksicherheit, Cloud-Abhängigkeiten, smarte Aktuatoren). 
-Die unstrukturierte Nutzung von generativen KI-Modellen (z. B. ChatGPT) als Lösungshelfer führt in der Praxis oft zu gefährlichen Ergebnissen: Die KI halluziniert Hardware-Spezifikationen, ignoriert physische Gefahren (z. B. fehlende Hinderniserkennung bei Fernsteuerung) und liefert voreilige Code-Snippets, ohne das Gesamtsystem abzusichern.
+**Ausgangslage und Ziele der Betroffenen:** 
+Kleine Handwerksbetriebe (wie Torbauer) und technikaffine Hausbesitzer sehen sich zunehmend mit dem Bedürfnis konfrontiert, bestehende mechanische Anlagen in ein modernes Smart-Home-Ökosystem zu integrieren. Ihr Ziel ist es, eine komfortable App- oder Sprachsteuerung (wie Apple HomeKit) für Geräte wie Garagentore bereitzustellen, ohne die Kernfunktion der Anlage zu beeinträchtigen.
 
-**Bestehende Ansätze:**
-Zwar existieren Multi-Agenten-Frameworks (z. B. AutoGen, CrewAI), diese fokussieren jedoch primär auf reine Software-Entwicklung. Für die Schnittstelle zwischen physischer Hardware und IT fehlt ein strukturierter "Human-in-the-Loop"-Ansatz, der erzwingt, dass Annahmen geprüft und Sicherheitsrisiken physischer Aktuatoren zwingend mitigiert werden.
+**Hindernisse und heutige Praxis:**
+Während die rein mechanische Installation zur unangefochtenen Kernkompetenz dieser Zielgruppe gehört, stossen sie bei der digitalen Integration auf massive Hürden. Es fehlen oft das tiefe Wissen und die methodischen Werkzeuge für eine sichere, resiliente Einbindung in IT-Ökosysteme. Handwerker versuchen oft, diese Lücke durch unstrukturierte Nutzung von KI (z. B. ChatGPT) zu schliessen. 
 
-**Zielsetzung und Fragestellung:**
-Das Ziel ist die Schaffung eines KI-basierten Vorgehensmodells, das diese Lücke schliesst und eine sichere und nachvollziehbare Lösungsfindung ermöglicht.
-*Leitende Fragestellung:* Wie lässt sich ein IoT-Entwicklungsproblem mit einer mehragentigen, KI-gestützten Vorgehensweise systematisch lösen, sodass der Prozess nachvollziehbar, sicher und für Anwender ohne tiefe IT-Expertise wiederholbar ist?
+**Relevanz des Problems:**
+Der unstrukturierte KI-Einsatz führt oft zu gefährlichen Ergebnissen. Die KI tendiert zu sofortigen Bastelanleitungen und halluziniert Spezifikationen (z. B. inexistente Klemmen). Schwerwiegender ist, dass Sprachmodelle physische Gefahren, wie Quetschgefahr bei Fernsteuerung ohne Sichtkontakt, ignorieren. Der fehlende "Human-in-the-Loop"-Ansatz, der den Nutzer zwingt, Spezifikationen und Gefahren physisch zu validieren, macht diesen KI-Einsatz zu einem massiven Sicherheitsrisiko für Leib und Leben sowie für die Garantieleistungen der Gerätehersteller.
 
 ## 2. Lösung
-**Geplantes Artefakt:** 
-Das Hauptartefakt ist ein "KI-IoT-Prozess-Framework". Es besteht aus einer Sequenz von acht spezialisierten KI-Agenten-Rollen (Requirements, Research, Architecture, Security, Implementation, Test, Review, Documentation) sowie einem übergeordneten "KI-Koordinator". Dieser interaktive Koordinator steuert den "Human-in-the-Loop"-Ansatz: Die Agenten kommunizieren nicht frei, sondern unterliegen strikten System-Prompts. Der Koordinator analysiert die Ergebnisse und errichtet gezielt Blockaden (z.B. einen "Hard Stop" im Requirements-Prozess), falls der Mensch notwendige Hardware-Daten nicht physisch validiert hat.
+Um das beschriebene Problem zu lösen, entwickeln wir in diesem Projekt ein strukturiertes, agentenbasiertes KI-Orchestrierungs-Framework.
 
-**Anforderungen an das Artefakt:**
-- *Anti-Halluzination:* Das Modell darf keine technischen Daten erfinden.
-- *Traceability:* Sicherheitsrisiken müssen nachweisbar in physische Testprotokolle übersetzt werden.
-- *Modellunabhängigkeit:* Die Prompts müssen auf verschiedenen LLMs zu sicheren Resultaten führen.
+**Projektziel (Das Artefakt):**
+Das zu entwickelnde Artefakt ist ein "KI-IoT-Prozess-Framework", das in einem Python-Skript (Coordinator Harness) realisiert wird. Es besteht aus einer Sequenz von acht spezialisierten KI-Agenten-Rollen (Requirements, Research, Architecture, Security, Implementation, Test, Review, Documentation). Im Zentrum steht ein übergeordneter "KI-Koordinator". Dieser steuert den Informationsfluss und errichtet gezielt Blockaden. Der zentrale Mechanismus ist ein "Hard Stop": Die KI verweigert zwingend die weitere Lösungsfindung, bis der Mensch die tatsächlichen Hardware-Daten (wie Hersteller und Modell vom Typenschild) physisch validiert und in das System eingespeist hat.
 
-**Erwarteter Nutzen:**
-Handwerker und Bastler erhalten einen Leitfaden, der sie davor bewahrt, unsichere Bastellösungen (z.B. Cloud-Abhängigkeiten, ungesicherte Relais) zu verbauen, und stattdessen durch den strengen Koordinator zu einer professionellen, rückbaubaren Architektur geführt werden.
+**Wirkungsziel (Der Nutzen):**
+Das Wirkungsziel ist die Erhöhung der Sicherheit bei IoT-Projekten. Durch Zwangskopplung von Security-Rollen zwingt das System den Menschen zu Achtsamkeit. Handwerker erhalten einen sicheren Leitfaden und werden vor gefährlichen Basteleien bewahrt. Das Mittel erreicht die Wirkung, indem es die generische Konversation durch ein stark strukturiertes Meta-Prompting ersetzt, welches Halluzinationen methodisch unterbindet.
 
-## 3. Umsetzung
-**Methoden und Vorgehen:**
-Die Thesis wird als einwöchiger Sprint strukturiert.
-1. *Meta-Ebene:* Entwicklung der System-Prompts für die acht Agenten.
-2. *Praxis-Ebene (Use-Case):* Anwendung des Frameworks auf ein reales Problem: Die Integration eines "HORI like it pro 600" Garagentorantriebs in das Apple iOS-Ökosystem ohne Garantieverlust.
-3. *Dokumentation:* Strikte Trennung von Roheingaben (Prompts) und KI-Ausgaben (Logs) zur Sicherstellung der Reliabilität.
+## 3. Vorgehen
+Das Vorhaben wird als strukturierter Sprint durchgeführt und gliedert sich in vier Arbeitspakete (AP):
 
-**Ressourcen und Zeitplan:**
-- LLM-Zugänge (GPT-4, Claude).
-- Hardware: "HORI like it pro 600" Antrieb, iOS-Gerät.
-- Tag 1-2: Artefakt-Entwicklung (Prompt-Design).
-- Tag 3-4: Praxis-Durchlauf (Phase 1-4).
-- Tag 5-6: Implementation & Prüfung.
-- Tag 7: Verfassen des Schlussberichts.
+**AP1: Entwicklung der Meta-Ebene (Das Prompt-Design)**
+* *Tätigkeit/Methode:* Iteratives Prompt-Engineering und System-Design für die acht spezialisierten Agenten-Rollen und den KI-Koordinator. Programmierung des Python-Harness, welches die Kommunikation mit den LLM-APIs (OpenAI, Anthropic) übernimmt.
+* *Erwartetes Ergebnis:* Acht getestete Markdown-Prompts sowie das lauffähige Orchestrierungs-Skript (`coordinator_harness.py`).
+* *Zeitraum/Ressourcen:* Tag 1 bis 2. Benötigt LLM-API-Schlüssel (OpenAI, Claude) und Python-Entwicklungsumgebung.
 
-## 4. Evaluation / Validierung
-**Kriterien und Prüfmethode:**
-Das Framework gilt als validiert, wenn zwei Nachweise erbracht sind:
-1. *Nachweis der physischen Funktion & Sicherheit (Use-Case):* Ein physischer Prototyp am Garagentor, der die vom KI-System erstellten Sicherheitstests (z. B. automatischer Stopp bei Widerstand, FaceID-Pflicht für Voice-Control) erfolgreich besteht.
-2. *Nachweis der Modellunabhängigkeit (Strategie A):* Der "Hard-Stop"-Mechanismus der Methodik wird durch einen Quer-Test mit einem zweiten, unabhängigen LLM evaluiert, um die Reliabilität des Prompts zu beweisen.
+**AP2: Praxis-Durchlauf und Physische Anwendung (Der Use-Case)**
+* *Tätigkeit/Methode:* Anwendung des Artefakts auf ein reales Problem: Die Integration eines bestehenden "HORI like it pro 600" Garagentorantriebs in das Apple iOS-Ökosystem. Der Human-in-the-Loop Prozess wird Schritt für Schritt durchlaufen, wobei absichtlich unvollständige Startparameter übergeben werden, um den "Hard Stop" zu testen.
+* *Erwartetes Ergebnis:* Die KI-generierte, sichere Architektur-Spezifikation (inkl. Materialliste und Relais-Auswahl) sowie Testprotokolle.
+* *Zeitraum/Ressourcen:* Tag 3 bis 4. Benötigt physischen Zugang zum HORI-Garagentorantrieb und Herstellerdokumentationen.
 
-**Benötigte Belege:**
-- Generierte Log-Dateien des KI-Prozesses.
-- Prüfprotokoll des Garagentor-Tests (Checkliste).
-- Log-Beweis des Validierungs-Tests mit dem zweiten LLM.
+**AP3: Physische Implementation und Systemtests**
+* *Tätigkeit/Methode:* Beschaffung der vom Architektur-Agenten definierten Hardware, Verkabelung gemäss KI-Spezifikation und Ausführung des vom Test-Agenten geschriebenen Prüfprotokolls am realen Objekt.
+* *Erwartetes Ergebnis:* Ein funktionierender, sicherer und per iPhone steuerbarer Garagentorantrieb.
+* *Zeitraum/Ressourcen:* Tag 5 bis 6. (Abhängig von der Lieferzeit der Zubehör-Hardware).
 
+**AP4: Dokumentation und Evaluation**
+* *Tätigkeit/Methode:* Durchführung von A/B-Tests mit anderen KI-Modellen. Verfassen des Schlussberichts.
+* *Erwartetes Ergebnis:* Die fertige Thesis sowie dokumentierte Prüfbelege im GitHub-Repository.
+* *Zeitraum:* Tag 7.
 
+## 4. Evaluation/Validierung
+Das Artefakt gilt als validiert, wenn durch objektive Kriterien nachgewiesen wird, dass das Problem der Halluzination verhindert und der Nutzen (Sicherheit) erzielt wurde. Dazu werden zwei Methoden angewendet:
 
+**1. Zuverlässigkeit und Traceability am Use-Case (Physische Validierung):**
+Es wird durch einen Testeinsatz geprüft, ob der erstellte Prototyp am Garagentor funktioniert. Zudem muss die "Traceability" (Nachvollziehbarkeit) gegeben sein: Sicherheitskritische KI-Forderungen (wie ein physischer Kraftabschaltungs-Test mit einem Karton oder eine erzwungene FaceID-Sperre für Siri-Sprachbefehle) müssen sich lückenlos in den generierten Testprotokollen wiederfinden. Der Beleg erfolgt durch die vom System generierten Logs und das Abhak-Protokoll am Tor.
 
-## 5. Quellenverzeichnis
+**2. A/B-Tests und Technologie-Evaluierung (Modellunabhängigkeit):**
+Um zu beweisen, dass die Problemlösung durch das entwickelte Artefakt (und nicht nur durch ein smartes LLM) bedingt ist, wird ein Experiment (A/B-Test) mit dem Modell Claude 3.5 Sonnet durchgeführt. Das Modell wird im unstrukturierten Web-Chat (Baseline) sowie im Harness getestet. Der Erfolg ist gegeben, wenn die Baseline unsichere Annahmen generiert, das Artefakt jedoch blockiert. Zusätzlich wird die Methodik durch Quer-Tests mit kleineren Modellen (Phi-4-reasoning, GPT-4o-mini) evaluiert, um die Leistungsgrenzen und die Resilienz des Systems gegenüber schwächeren Modellen offenzulegen (negative Befunde). Alle Interaktionen werden als Markdown-Logs gesichert.
+
+## Quellenverzeichnis
 - ZHAW: "Relevante Forschung & Entwicklung", Projektantragskomponenten.pdf.
+- ZHAW: "CAS HAIC - Disposition", thesis-disposition.pdf.
 - Open-Source Prompting Guidelines für Security und IoT.
 - Montage- und Betriebsanleitung: HORI like it pro 600.
