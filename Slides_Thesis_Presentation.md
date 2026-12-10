@@ -57,26 +57,27 @@ Die KI verweigert die Architekturplanung zwingend, bis der Mensch physische Para
 <br>
 
 * **Anti-Halluzination:** Struktur zwingt zu Fakten
-* **Traceability:** Gefahren werden in Testprotokolle übersetzt
+* **Traceability:** Physische Gefahren werden in Testprotokolle übersetzt
 
 ---
 
-# Evaluation 1: Grenzen der Kleinmodelle
+# 1. Technologie-Evaluierung
 
-Der "Hard Stop" funktioniert modellübergreifend, aber das Hardware-Wissen fehlt.
+Der "Hard Stop" funktioniert modellübergreifend, aber Fachwissen variiert massiv.
 
 <br>
 
 * **Phi-4-reasoning:**
   Abbruch in Phase 1 (Latenz und Performance ungenügend)
 * **GPT-4o-mini:**
-  Scheiterte am Use-Case "Hornbach Garagentor" (Tiefgreifende Elektrotechnik-Fakten zu Nischenprodukten fehlten)
+  Scheiterte am "Hornbach Garagentor" (Tiefgreifende Elektrotechnik-Fakten zu Nischenprodukten fehlten)
+* **Fazit der Evaluierung:** Für sichere Hardware-Planung braucht es grosskalibrige LLMs (Claude, Gemini Pro).
 
 ---
 
-# Evaluation 2: A/B-Test mit Claude 3.5
+# 2. Artefakt-Validierung: Der Garagentor Use-Case
 
-Gleicher vager Prompt, zwei verschiedene Systeme.
+Gleicher vager Prompt, zwei verschiedene Systeme an dem Use Case: "Garagentor smart machen".
 
 <div class="grid-2">
 <div class="box-alert">
@@ -85,7 +86,7 @@ Empfiehlt sofort Basteleien (ESP32) <em>ohne</em> nach dem genauen Tor-Modell zu
 </div>
 <div class="box">
 <strong>Artefakt: Claude im API-Harness</strong><br>
-Blockiert sofort (Hard-Stop). Erzwingt Fakten. Erkennt danach selbstständig das 100mA-Limit des Ports. <span class="highlight">Sicher.</span>
+Blockiert (Hard-Stop). Erzwingt Hersteller-Fakten.<br><br>Erkennt 100mA-Limit des Ports.<br>Schreibt FaceID-Sperre in den Testplan. <span class="highlight">Sicher.</span>
 </div>
 </div>
 
@@ -100,4 +101,3 @@ Blockiert sofort (Hard-Stop). Erzwingt Fakten. Erkennt danach selbstständig das
 * IoT-Probleme lassen sich durch KI sicher lösen, wenn Konversation durch strukturiertes **Agenten-Prompting** ersetzt wird.
 * Die Zwangskopplung von Security-Rollen erzwingt **physische Achtsamkeit** beim Menschen.
 * Die Qualität der Lösung hängt final vom Hardware-Fachwissen des **gewählten LLMs** ab.
-
